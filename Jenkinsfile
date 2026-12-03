@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     tools {
-        maven 'maven3'
-        jdk 'jdk'
+        maven 'Maven-3.10'
+        jdk 'JDK-17'
     }
     
     stages {
@@ -38,7 +38,7 @@ pipeline {
                 echo 'Running SonarQube Analysis'
 
                 withSonarQubeEnv('SonarQube-Local') {
-                    bat 'mvn sonar:sonar -Dsonar.projectKey=Jenkins-Calculator'
+                    bat 'mvn sonar:sonar -Dsonar.projectKey=simple-calculator1'
                 }
             }
         }
