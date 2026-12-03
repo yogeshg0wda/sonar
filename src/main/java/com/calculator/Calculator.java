@@ -1,7 +1,6 @@
 package com.calculator;
 
 public class Calculator {
-    int i, j, k, l, a, q, w, e, r;
 
     public int add(int a, int b) {
         return a + b;
@@ -23,15 +22,7 @@ public class Calculator {
     }
 
     public boolean isPositive(int number) {
-        if (number > 0) {
-            return true;
-        } else if (number < 0) {
-            return false;
-        } else if (number > 0) {
-            return true;
-        } else {
-            return false;
-        }
+        return number > 0;
     }
 
     public static void main(String[] args) {
