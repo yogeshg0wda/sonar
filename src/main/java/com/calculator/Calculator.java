@@ -1,10 +1,10 @@
 package com.calculator;
 
-public class Calculator {  
-	int i,j,k,l,a,q,w,e,r;
+public class Calculator {
+    int i, j, k, l, a, q, w, e, r;
+
     public int add(int a, int b) {
         return a + b;
-        
     }
 
     public int subtract(int a, int b) {
@@ -21,7 +21,19 @@ public class Calculator {
         }
         return (double) a / b;
     }
-    
+
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
 
@@ -30,5 +42,6 @@ public class Calculator {
         System.out.println("Subtraction: " + calculator.subtract(10, 5));
         System.out.println("Multiplication: " + calculator.multiply(10, 5));
         System.out.println("Division: " + calculator.divide(10, 5));
+        System.out.println("Is 10 positive? " + calculator.isPositive(10));
     }
 }
