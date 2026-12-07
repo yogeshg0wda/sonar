@@ -3,7 +3,8 @@ pipeline {
 
     environment {
         DOCKER_IMAGE = 'yogeshg0wda/jenkins-java-app'
-        DOCKER_CREDENTIALS = 'dockerhub-credentials'
+        DOCKER_CREDENTIALS = '9ccdb53e-d92b-4012-8239-220f363def93'
+
     }
 
     stages {
